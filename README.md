@@ -14,4 +14,4 @@ Open `index.html` in a current version of Microsoft Edge or Google Chrome, then 
 
 After enabling GitHub Pages for the `main` branch and repository root, the site will be available at:
 
-`https://senghortkry080102-ui.github.io/uni-holdings-bi-dashboard/`
+`https://SenghortCambodia-KH.github.io/uni-holdings-bi-dashboard/`
